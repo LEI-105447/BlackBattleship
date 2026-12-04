@@ -43,6 +43,7 @@ Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C*
   - Aceitação: o tabuleiro 10×10 “Your boats” mostra os 5 navios.
 - **US7 (M).** Como jogador, quero que uma casa disparada fique marcada como falha ou acerto, para saber o resultado de cada disparo.
   - Aceitação: a casa mostra a marca correspondente (falha ou fogo).
+  - ✅ Testada (128791): `UserStoryTest6`
 - **US8 (S).** Como jogador, quero voltar a disparar quando acerto num navio, para continuar a atacar. *(regra descrita na página do jogo)*
   - Aceitação: após um acerto, continua a ser a minha vez.
 - **US9 (S).** Como jogador, quero ver de quem é a vez de jogar e o tempo restante, para saber quando devo disparar.
@@ -102,7 +103,6 @@ Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C*
 
 - **US27 (C).** Como jogador, quero trocar mensagens com o adversário na caixa “Write a message…” da sala, para comunicar durante a partida.
   - Aceitação: a sala tem uma caixa de mensagem e o botão de enviar.
-  - ✅ Testada (128791): `UserStoryTest6`
 - **US28 (C).** Como jogador, quero voltar a jogar no fim da partida (“Play again!”), para pedir uma revanche.
   - Aceitação: o ecrã final mostra o botão “Play again!”.
   - ✅ Testada (128791): `UserStoryTest1`
