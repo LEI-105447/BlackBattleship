@@ -52,6 +52,7 @@ Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C*
   - ✅ Testada (83590): `UserStoryTest4`
 - **US11 (C).** Como jogador, quero apanhar prendas no tabuleiro ao acertar nelas, para ganhar armas extra. *(descrito na página do jogo)*
   - Aceitação: ao acertar numa prenda, a arma é acrescentada às minhas armas.
+  - ✅ Testada (128791): `UserStoryTest5`
 - **US12 (S).** Como jogador, quero desistir de uma partida (“Abort game” no início, “Resign” depois de jogar), para terminar o jogo quando já não quero continuar.
   - Aceitação: o botão pede confirmação (“Are you sure you want to continue?”) e, ao confirmar, a partida termina.
   - ✅ Testada (83590): `UserStoryTest5`
@@ -79,6 +80,7 @@ Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C*
 
 - **US20 (S).** Como jogador, quero abrir “Create tournament”, para organizar um campeonato.
   - Aceitação: abre a página “Tournament creation”.
+  - ✅ Testada (128791): `UserStoryTest4`
 - **US21 (S).** Como organizador, quero dar um nome ao torneio, para os amigos o reconhecerem.
   - Aceitação: o campo “Tournament name” aceita o nome e o torneio apresenta-o.
   - ✅ Testada (128782): `UserStoryTest5`
@@ -100,12 +102,16 @@ Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C*
 
 - **US27 (C).** Como jogador, quero trocar mensagens com o adversário na caixa “Write a message…” da sala, para comunicar durante a partida.
   - Aceitação: a sala tem uma caixa de mensagem e o botão de enviar.
+  - ✅ Testada (128791): `UserStoryTest6`
 - **US28 (C).** Como jogador, quero voltar a jogar no fim da partida (“Play again!”), para pedir uma revanche.
   - Aceitação: o ecrã final mostra o botão “Play again!”.
+  - ✅ Testada (128791): `UserStoryTest1`
 - **US29 (C).** Como jogador, quero sair da sala (“Leave room”), para abandonar uma sala sem jogar.
   - Aceitação: o botão “Leave room” fecha a sala e regressa à página do jogo.
+  - ✅ Testada (128791): `UserStoryTest3`
 - **US30 (C).** Como organizador, quero acrescentar uma descrição ao torneio (“+ Add a description”) e escolher o nome entre as sugestões (“Try: Battleship Friday Cup…”), para o preencher mais depressa.
   - Aceitação: a página de criação mostra as sugestões de nome e a opção de descrição.
+  - ✅ Testada (128791): `UserStoryTest2`
 - **US31 (S).** Como jogador, quero ler as regras do jogo na própria página, para saber como se joga antes de começar.
   - Aceitação: a página do jogo mostra a secção "Rules of Battleship game online", com a grelha 10×10 e a frota de cinco navios (5, 4, 3, 3 e 2 casas).
   - ✅ Testada (128782): `UserStoryTest6`
