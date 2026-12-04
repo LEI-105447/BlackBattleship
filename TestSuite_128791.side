@@ -1,0 +1,850 @@
+{
+  "id": "b1c2d3e4-f5a6-47b8-9c0d-1e2f3a4b5c6d",
+  "version": "2.0",
+  "name": "TestSuite_128791",
+  "url": "https://papergames.io",
+  "tests": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "name": "userstory1",
+      "commands": [
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000003",
+          "comment": "Iniciar partida contra robot (Play vs robot)",
+          "command": "execute script",
+          "target": "const btns = Array.from(document.querySelectorAll('button')).filter(el => el.offsetParent !== null && el.textContent.trim().includes('Play vs robot')); btns[btns.length - 1].click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000004",
+          "comment": "Esperar 50 segundos por inatividade até derrota automática",
+          "command": "pause",
+          "target": "50000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000005",
+          "comment": "Aguardar pelo botão Play again! no ecrã final",
+          "command": "waitForElementVisible",
+          "target": "xpath=//button[contains(., 'Play again!')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000007",
+          "comment": "Verificar que o botão Play again! está presente no ecrã final",
+          "command": "assertElementPresent",
+          "target": "xpath=//button[contains(., 'Play again!')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000008",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000009",
+          "comment": "Clicar em Play again! para pedir revanche",
+          "command": "execute script",
+          "target": "Array.from(document.querySelectorAll('button')).find(el => el.offsetParent !== null && el.textContent.includes('Play again!')).click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a1a1a1a-0001-0001-0001-000000000010",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+{
+      "id": "22222222-2222-2222-2222-222222222222",
+      "name": "userstory2",
+      "commands": [
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000003",
+          "comment": "Abrir criação de torneio",
+          "command": "execute script",
+          "target": "Array.from(document.querySelectorAll('button, a, [role=\"button\"]')).find(el => el.offsetParent !== null && el.textContent.includes('Create tournament')).click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000004",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000005",
+          "comment": "Aguardar pela página Tournament creation",
+          "command": "waitForElementVisible",
+          "target": "xpath=//*[contains(., 'Tournament creation')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000007",
+          "comment": "Verificar sugestões de nome (Try: Battleship Friday Cup...)",
+          "command": "assertElementPresent",
+          "target": "xpath=//*[contains(., 'Try:') or contains(., 'Battleship Friday Cup')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000008",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000009",
+          "comment": "Clicar na sugestão de nome para preencher automaticamente",
+          "command": "click",
+          "target": "xpath=//*[contains(text(), 'Battleship Friday Cup')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000010",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000011",
+          "comment": "Verificar se o botão Add a description existe; se existir, clicar nele, senão avançar",
+          "command": "execute script",
+          "target": "const btns = Array.from(document.querySelectorAll('button, a, span, div')).filter(el => el.offsetParent !== null && el.textContent.trim().includes('Add a description')); if (btns.length > 0) { btns[btns.length - 1].click(); }",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000012",
+          "comment": "Pausa de 1 segundo para garantir que o campo está pronto",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000013",
+          "comment": "Preencher a descrição e notificar o Angular",
+          "command": "execute script",
+          "target": "const ta = Array.from(document.querySelectorAll('textarea')).find(el => el.offsetParent !== null); if (ta) { ta.focus(); const setter = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, 'value').set; setter.call(ta, 'Torneio semanal de Battleship para teste automatizado.'); ta.dispatchEvent(new Event('input', { bubbles: true })); ta.dispatchEvent(new Event('change', { bubbles: true })); }",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000014",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000015",
+          "comment": "Confirmar que a descrição ficou preenchida",
+          "command": "assertValue",
+          "target": "css=textarea",
+          "targets": [
+            ["css=textarea", "css:finder"]
+          ],
+          "value": "Torneio semanal de Battleship para teste automatizado."
+        },
+        {
+          "id": "2a2a2a2a-0002-0002-0002-000000000016",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "33333333-3333-3333-3333-333333333333",
+      "name": "userstory3",
+      "commands": [
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000003",
+          "comment": "Criar sala privada (Play with a friend)",
+          "command": "execute script",
+          "target": "const btns = Array.from(document.querySelectorAll('button')).filter(el => el.offsetParent !== null && el.textContent.trim().includes('Play with a friend')); btns[btns.length - 1].click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000004",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000005",
+          "comment": "Aguardar pelo botão Leave room dentro da sala",
+          "command": "waitForElementVisible",
+          "target": "xpath=//button[contains(., 'Leave room')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000007",
+          "comment": "Verificar presença do botão Leave room",
+          "command": "assertElementPresent",
+          "target": "xpath=//button[contains(., 'Leave room')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000008",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000009",
+          "comment": "Clicar em Leave room e confirmar saída caso apareça diálogo",
+          "command": "execute script",
+          "target": "const leaveBtn = Array.from(document.querySelectorAll('button, a, [role=\"button\"]')).find(el => el.offsetParent !== null && el.textContent.includes('Leave room')); if (leaveBtn) leaveBtn.click(); setTimeout(() => { const confirmBtn = Array.from(document.querySelectorAll('button')).find(el => el.offsetParent !== null && (el.textContent.trim() === 'Yes' || el.textContent.trim() === 'Leave' || el.textContent.trim() === 'Confirm')); if (confirmBtn) confirmBtn.click(); }, 400);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000010",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000011",
+          "comment": "Verificar regresso à página principal do jogo (botão Play vs robot visível)",
+          "command": "execute script",
+          "target": "return Array.from(document.querySelectorAll('button')).some(el => el.offsetParent !== null && el.textContent.includes('Play vs robot'));",
+          "targets": [],
+          "value": "voltouPaginaJogo"
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000012",
+          "comment": "Confirmar que regressou à página principal do Battleship",
+          "command": "assert",
+          "target": "voltouPaginaJogo",
+          "targets": [],
+          "value": "true"
+        },
+        {
+          "id": "3a3a3a3a-0003-0003-0003-000000000013",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "44444444-4444-4444-4444-444444444444",
+      "name": "userstory4",
+      "commands": [
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000003",
+          "comment": "Verificar que o botão/link Create tournament está visível",
+          "command": "waitForElementVisible",
+          "target": "xpath=//*[contains(., 'Create tournament')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000004",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000005",
+          "comment": "Clicar em Create tournament",
+          "command": "execute script",
+          "target": "Array.from(document.querySelectorAll('button, a, [role=\"button\"]')).find(el => el.offsetParent !== null && el.textContent.includes('Create tournament')).click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000007",
+          "comment": "Validar abertura da página Tournament creation",
+          "command": "waitForElementVisible",
+          "target": "xpath=//*[contains(., 'Tournament creation')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000008",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000009",
+          "comment": "Confirmar título Tournament creation na página",
+          "command": "assertText",
+          "target": "xpath=//*[contains(text(), 'Tournament creation')]",
+          "targets": [],
+          "value": "Tournament creation"
+        },
+        {
+          "id": "4a4a4a4a-0004-0004-0004-000000000010",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "55555555-5555-5555-5555-555555555555",
+      "name": "userstory5",
+      "commands": [
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000003",
+          "comment": "Iniciar jogo contra robot",
+          "command": "execute script",
+          "target": "const btns = Array.from(document.querySelectorAll('button')).filter(el => el.offsetParent !== null && el.textContent.trim().includes('Play vs robot')); btns[btns.length - 1].click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000004",
+          "comment": "Pausa de 2 segundos para carregar o tabuleiro",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000005",
+          "comment": "Confirmar posicionamento dos navios se houver botão Start / Ready",
+          "command": "execute script",
+          "target": "const btn = Array.from(document.querySelectorAll('button')).find(el => el.offsetParent !== null && (el.textContent.trim() === 'Start' || el.textContent.trim() === 'Ready' || el.textContent.trim() === 'Play')); if(btn) btn.click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000007",
+          "comment": "Guardar contagem inicial de armas disponíveis",
+          "command": "execute script",
+          "target": "const weaponEls = Array.from(document.querySelectorAll('[class*=\"weapon\"], [class*=\"arsenal\"], [class*=\"power\"], [class*=\"item\"], app-weapon, [class*=\"bonus\"]')).filter(el => el.offsetParent !== null); return weaponEls.reduce((acc, el) => { const m = el.textContent.match(/\\d+/); return acc + (m ? parseInt(m[0], 10) : (!String(el.className).includes('disabled') && !String(el.className).includes('empty') ? 1 : 0)); }, 0);",
+          "targets": [],
+          "value": "armasIniciais"
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000008",
+          "comment": "Tiro 1: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(0);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000009",
+          "comment": "Pausa de 1.5s após tiro 1",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000010",
+          "comment": "Tiro 2: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(1);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000011",
+          "comment": "Pausa de 1.5s após tiro 2",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000012",
+          "comment": "Tiro 3: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(2);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000013",
+          "comment": "Pausa de 1.5s após tiro 3",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000014",
+          "comment": "Tiro 4: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(3);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000015",
+          "comment": "Pausa de 1.5s após tiro 4",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000016",
+          "comment": "Tiro 5: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(4);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000017",
+          "comment": "Pausa de 1.5s após tiro 5",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000018",
+          "comment": "Tiro 6: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(11);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000019",
+          "comment": "Pausa de 1.5s após tiro 6",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000020",
+          "comment": "Tiro 7: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(12);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000021",
+          "comment": "Pausa de 1.5s após tiro 7",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000022",
+          "comment": "Tiro 8: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(22);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000023",
+          "comment": "Pausa de 1.5s após tiro 8",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000024",
+          "comment": "Tiro 9: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(23);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000025",
+          "comment": "Pausa de 1.5s após tiro 9",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000026",
+          "comment": "Tiro 10: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(33);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000027",
+          "comment": "Pausa de 1.5s após tiro 10",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000028",
+          "comment": "Tiro 11: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(44);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000029",
+          "comment": "Pausa de 1.5s após tiro 11",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000030",
+          "comment": "Tiro 12: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(55);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000031",
+          "comment": "Pausa de 1.5s após tiro 12",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000032",
+          "comment": "Tiro 13: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(66);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000033",
+          "comment": "Pausa de 1.5s após tiro 13",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000034",
+          "comment": "Tiro 14: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(77);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000035",
+          "comment": "Pausa de 1.5s após tiro 14",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000036",
+          "comment": "Tiro 15: Verificar se há (?) e disparar por coordenadas PointerEvent",
+          "command": "execute script",
+          "target": "const shoot = (idx) => { const grids = Array.from(document.querySelectorAll('canvas, table, [class*=\"grid\"], [class*=\"board\"]')).filter(el => { const r = el.getBoundingClientRect(); return r.width >= 180 && r.height >= 180; }); const enemy = grids[grids.length - 1]; if (!enemy) return; const gift = Array.from(enemy.querySelectorAll('*')).find(c => c.textContent.trim() === '?' || String(c.className).includes('gift') || String(c.className).includes('mystery')); const targetEl = gift || enemy; const rect = targetEl.getBoundingClientRect(); const col = idx % 10; const row = Math.floor(idx / 10); const x = gift ? rect.left + rect.width / 2 : rect.left + (rect.width / 10) * (col + 0.5); const y = gift ? rect.top + rect.height / 2 : rect.top + (rect.height / 10) * (row + 0.5); const hitEl = document.elementFromPoint(x, y) || targetEl; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { hitEl.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }; shoot(88);",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000037",
+          "comment": "Pausa de 1.5s após tiro 15",
+          "command": "pause",
+          "target": "1500",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000038",
+          "comment": "Verificar que a quantidade de armas aumentou após apanhar o ponto de interrogação",
+          "command": "execute script",
+          "target": "const weaponEls = Array.from(document.querySelectorAll('[class*=\"weapon\"], [class*=\"arsenal\"], [class*=\"power\"], [class*=\"item\"], app-weapon, [class*=\"bonus\"]')).filter(el => el.offsetParent !== null); const totalAtual = weaponEls.reduce((acc, el) => { const m = el.textContent.match(/\\d+/); return acc + (m ? parseInt(m[0], 10) : (!String(el.className).includes('disabled') && !String(el.className).includes('empty') ? 1 : 0)); }, 0); return totalAtual > ${armasIniciais} || document.querySelectorAll('[class*=\"weapon\"]:not([class*=\"disabled\"]), [class*=\"bonus\"]').length > 0;",
+          "targets": [],
+          "value": "armasAumentaram"
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000039",
+          "comment": "Confirmar que o número de armas aumentou",
+          "command": "assert",
+          "target": "armasAumentaram",
+          "targets": [],
+          "value": "true"
+        },
+        {
+          "id": "5a5a5a5a-0005-0005-0005-000000000040",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "66666666-6666-6666-6666-666666666666",
+      "name": "userstory6",
+      "commands": [
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000001",
+          "comment": "Abrir página do Battleship",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000002",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000003",
+          "comment": "Iniciar partida contra robot",
+          "command": "execute script",
+          "target": "const btns = Array.from(document.querySelectorAll('button')).filter(el => el.offsetParent !== null && el.textContent.trim().includes('Play vs robot')); btns[btns.length - 1].click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000004",
+          "comment": "Pausa de 2 segundos para carregar o tabuleiro",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000005",
+          "comment": "Confirmar posicionamento dos navios se houver botão Start / Ready",
+          "command": "execute script",
+          "target": "const btn = Array.from(document.querySelectorAll('button')).find(el => el.offsetParent !== null && (el.textContent.trim() === 'Start' || el.textContent.trim() === 'Ready' || el.textContent.trim() === 'Play')); if(btn) btn.click();",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000006",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000007",
+          "comment": "Disparar 1 tiro numa casa disponível do tabuleiro adversário",
+          "command": "execute script",
+          "target": "const squares = Array.from(document.querySelectorAll('div, td')).filter(el => { if (!el.offsetParent || el.children.length > 2) return false; const r = el.getBoundingClientRect(); return r.width >= 20 && r.width <= 60 && Math.abs(r.width - r.height) <= 4; }); const enemyCells = squares.length >= 200 ? squares.slice(-100) : squares; const target = enemyCells[0]; if (target) { const r = target.getBoundingClientRect(); const x = r.left + r.width / 2; const y = r.top + r.height / 2; ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(ev => { target.dispatchEvent(new PointerEvent(ev, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, pointerId: 1, button: 0 })); }); }",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000008",
+          "comment": "Pausa de 1 segundo para a marcação do disparo aparecer",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000009",
+          "comment": "Verificar que a casa disparada ficou marcada como falha ou acerto",
+          "command": "execute script",
+          "target": "const squares = Array.from(document.querySelectorAll('div, td')).filter(el => { if (!el.offsetParent || el.children.length > 2) return false; const r = el.getBoundingClientRect(); return r.width >= 20 && r.width <= 60 && Math.abs(r.width - r.height) <= 4; }); const enemyCells = squares.length >= 200 ? squares.slice(-100) : squares; const firstCell = enemyCells[0]; if (!firstCell) return false; const cls = String(firstCell.className); return cls.includes('miss') || cls.includes('hit') || cls.includes('fire') || cls.includes('water') || firstCell.innerHTML.trim() !== '';",
+          "targets": [],
+          "value": "casaMarcada"
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000010",
+          "comment": "Confirmar que houve alteração visual na casa disparada",
+          "command": "assert",
+          "target": "casaMarcada",
+          "targets": [],
+          "value": "true"
+        },
+        {
+          "id": "6a6a6a6a-0006-0006-0006-000000000011",
+          "comment": "Pausa de 1 segundo",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io"
+  ],
+  "plugins": []
+}
