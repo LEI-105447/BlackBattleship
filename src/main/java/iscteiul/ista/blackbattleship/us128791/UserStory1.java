@@ -100,54 +100,10 @@ public class UserStory1 {
      */
 
     public void startGameVsRobot(String nickname) {
-
-        wait.until(ExpectedConditions
-                        .elementToBeClickable(PLAY_VS_ROBOT))
-                .click();
-
-        System.out.println("URL depois do clique: "
-                + driver.getCurrentUrl());
-
-        System.out.println("Dialogos encontrados: "
-                + driver.findElements(
-                By.cssSelector("mat-dialog-container")).size());
-
-        System.out.println("Campo nickname encontrado: "
-                + driver.findElements(NICKNAME_INPUT).size());
-
+        wait.until(ExpectedConditions.elementToBeClickable(PLAY_VS_ROBOT)).click();
         enterNicknameIfAsked(nickname);
-
-        pause(3000);
-
-        System.out.println("URL final: "
-                + driver.getCurrentUrl());
-
-        System.out.println("Cabeçalhos encontrados: "
-                + driver.findElements(MY_BOARD_HEADER).size());
-
-        System.out.println("Texto da página:");
-        System.out.println(driver.findElement(By.tagName("body"))
-                .getText());
-
-        // Guardar screenshot para diagnóstico
-        try {
-            org.openqa.selenium.OutputType.FILE.getClass();
-
-            File screenshot = ((org.openqa.selenium.TakesScreenshot) driver)
-                    .getScreenshotAs(org.openqa.selenium.OutputType.FILE);
-
-            java.nio.file.Files.copy(
-                    screenshot.toPath(),
-                    java.nio.file.Path.of("debug-battleship.png"),
-                    java.nio.file.StandardCopyOption.REPLACE_EXISTING
-            );
-
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-
-        wait.until(ExpectedConditions
-                .visibilityOfElementLocated(MY_BOARD_HEADER));
+        // Estamos na sala quando o URL passa a /r/<id>
+        wait.until(ExpectedConditions.urlContains("/r/"));
     }
 
 
