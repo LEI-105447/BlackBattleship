@@ -11,6 +11,10 @@
 | 128782 | João Mota | Engenharia Informática (PL) |
 | 128791 | João Nunes | Engenharia Informática (PL) |
 
+
+### Link de youtube para video dos testes
+https://youtu.be/OVmyMFZNOQc
+
 ## Product Backlog
 
 Backlog (Scrum, user stories numeradas) do jogo de batalha naval online https://papergames.io/en/battleship, elaborado a partir da consulta direta das suas páginas: página do jogo, partida contra o robot, definições de jogo, criação de torneios, os meus torneios, amigos e histórico.
@@ -18,6 +22,7 @@ Backlog (Scrum, user stories numeradas) do jogo de batalha naval online https://
 Prioridade (MoSCoW): **M** = Must (essencial), **S** = Should (importante), **C** = Could (desejável).
 
 ✅ = user story já testada, com o teste indicado por baixo (ver “Testes de aceitação” no fim). Cada membro marca aqui as suas.
+
 
 ### Épico A – Entrar e começar a jogar
 
