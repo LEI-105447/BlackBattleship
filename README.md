@@ -172,3 +172,32 @@ Projeto do Selenium IDE `TestSuite_128782` (ficheiro `TestSuite_128782.side`) co
 | `UserStoryTest6` | US31 – Como jogador, quero ler as regras do jogo na própria página, para saber como se joga antes de começar. | A secção “Rules of Battleship game online” indica a grelha de 10x10 e a frota de 5, 4, 3, 3 e 2 casas. |
 
 Os cenários foram gravados no Selenium IDE (Firefox) e depois corrigidos e completados com apoio de IA (localizadores, esperas, verificações e código Java). Os testes Java correm em Chrome com Java 23, JUnit 6 e Selenium 4.26.
+
+
+## Testes de aceitação (105447 – Rodrigo Silva)
+
+Projeto do Selenium IDE `TestSuite_105447` (ficheiro `TestSuite_105447.side`) com 4 cenários. Os Page Objects estão em `src/main/java/iscteiul/ista/blackbattleship/us105447` e os testes JUnit em `src/test/java/iscteiul/ista/blackbattleship/us105447`.
+
+| Teste | User story | O que verifica |
+|---|---|---|
+| `UserStoryTest1` | US19 – Como jogador, quero ver a minha lista de amigos e os convites pendentes, para jogar com eles mais facilmente. | A página “Friends” apresenta as mensagens de ausência de amigos e de convites pendentes. |
+| `UserStoryTest2` | US22 – Como organizador, quero escolher o jogo e o modo do torneio (“Leaderboard” ou “Bracket”), para definir o formato. | O jogo selecionado por omissão é Battleship e é possível alternar entre “Leaderboard” e “Bracket”, verificando o título correspondente a cada modo. |
+| `UserStoryTest3` | US25 – Como jogador, quero ver os meus torneios (“My tournaments”), para os acompanhar. | O acesso através do menu lateral apresenta a página “My tournaments” e a mensagem “You don't have any tournaments yet.”. |
+| `UserStoryTest4` | US32 – Como jogador, quero ver dois tabuleiros de 10×10 casas durante a partida, para acompanhar a minha frota e os meus disparos. | Durante uma partida contra o robot são apresentados exatamente dois tabuleiros, cada um com 100 casas. |
+
+Os cenários foram gravados no Selenium IDE (Firefox) e posteriormente corrigidos e completados com apoio de IA, nomeadamente na definição de localizadores, tempos de espera, verificações e implementação do código Java. Os testes Java correm em Chrome com Java 23, JUnit 6 e Selenium 4.26.0.
+
+### Execução dos testes Java
+
+```bash
+mvn "-Dtest=iscteiul.ista.blackbattleship.us105447.*Test" test
+```
+
+### Resultados da validação
+
+| Ambiente | Testes executados | Sucessos | Falhas |
+|---|---:|---:|---:|
+| Selenium IDE | 4 | 4 | 0 |
+| Selenium Java / JUnit | 4 | 4 | 0 |
+
+A execução conjunta dos quatro testes Java terminou com `BUILD SUCCESS`, sem falhas, erros ou testes ignorados.
